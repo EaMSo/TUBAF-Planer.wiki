@@ -1,3 +1,3 @@
 Willkommen im Wiki!!
 
-## DarkMode bei Computer verwenden sonst sieht der TUBAF-Planer nicht gut aus!
+## wenn noch nicht an DarkMode in den Einstellungen an machen sonst sieht der TUBAF-Planer nicht gut aus!
